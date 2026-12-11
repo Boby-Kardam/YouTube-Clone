@@ -1,6 +1,6 @@
 import React from 'react'
 import Sidebar from './Sidebar.jsx'
-import Video from './video.jsx'
+import Video from './Video.jsx'
 import { useAuth } from '../context/AuthProvider.jsx'
 import ListItems from './ListItems.jsx'
 
